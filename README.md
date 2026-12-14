@@ -1,10 +1,14 @@
 # 广东医科大学 · 湛江校区
 
-欢迎校友用自己拍的照片，补全公开资料里看不清的校园细节。一张照片也能参与。请看[拍摄建议和 AI 还原提示词](AI-PROMPTS.md)。
+把校园照片和下面这句话一起发给能下载文件、操作 Blender 的 AI 即可。
 
-[使用许可](LICENSE.md) · 允许个人免费使用和修改，禁止商用。
+```text
+请下载广东医科大学湛江校区模型（https://github.com/wwwen8878-maker/GDMU-Zhanjiang/raw/refs/heads/main/model/GDMU-Zhanjiang-V7.1.blend），用 Blender 对照我发的校园照片补全细节。看不清的地方保留原样，告诉我还要从哪个角度补拍。请另存新版并给我看前后对比。
+```
 
-**[下载 V7.1 可编辑模型](model/GDMU-Zhanjiang-V7.1.blend)** · [实景对照与还原说明](V7.1.md) · [历史版本 V5](model/GDMU-Zhanjiang-V5.blend)
+[使用许可](LICENSE.md) · 个人免费使用和修改，禁止商用。
+
+**[下载 V7.1 可编辑模型](https://github.com/wwwen8878-maker/GDMU-Zhanjiang/raw/refs/heads/main/model/GDMU-Zhanjiang-V7.1.blend)** · [实景对照与还原说明](V7.1.md) · [历史版本 V5](model/GDMU-Zhanjiang-V5.blend)
 
 V7.1 细化了南门门岗和伸缩门、天虹桥扇形铺砖、综合楼侧窗、湖心亭柱础与栏杆，并校正了运动场球网和标线的位置。使用 Blender 5.1.2 验证。
 
@@ -15,7 +19,7 @@ V7.1 细化了南门门岗和伸缩门、天虹桥扇形铺砖、综合楼侧窗
 ![V7.1 运动场](preview/v7.1-field.jpg)
 ## 打开模型
 
-在 GitHub 打开 [GDMU-Zhanjiang-V7.1.blend](model/GDMU-Zhanjiang-V7.1.blend)，选择下载原始文件。文件约 344.26 MB，内嵌全部 62 个在用图像资源。若下载到的文件只有一百多字节，说明拿到的是 Git LFS 指针，请按下方方式拉取完整文件。
+在 GitHub 打开 [GDMU-Zhanjiang-V7.1.blend](https://github.com/wwwen8878-maker/GDMU-Zhanjiang/raw/refs/heads/main/model/GDMU-Zhanjiang-V7.1.blend)，选择下载原始文件。文件约 344.26 MB，内嵌全部 62 个在用图像资源。若下载到的文件只有一百多字节，说明拿到的是 Git LFS 指针，请按下方方式拉取完整文件。
 
 安装 Git LFS 并登录有仓库访问权限的 GitHub 账号后，运行以下命令。
 
